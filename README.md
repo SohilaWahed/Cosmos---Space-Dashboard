@@ -1,4 +1,4 @@
-# Cosmos---Space-Dashboard 
+# Cosmos - Space-Dashboard 
 
 ## 📌 Current Status
 
