@@ -72,7 +72,7 @@ inputDate.addEventListener('input', () => {
 })
 
 loadBtn.addEventListener('click', async () => {
-  const space = await getSpecificdayInSpace(inputDate.value)
+  const space = await getApis.getSpecificDayInSpace(inputDate.value)
   state.space = space
   diaplaySpace(state.space)
 })

@@ -12,7 +12,7 @@ export async function getTodayInSpace() {
 }
 
 // get specific day in space 
-export async function getSpecificdayInSpace(date) {
+export async function getSpecificDayInSpace(date) {
 
     try {
 
