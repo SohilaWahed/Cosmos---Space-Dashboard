@@ -7,7 +7,7 @@ export function setDateInput(inputDate) {
 
 }
 
-export function setDateSpan(date) {
+export function setDateSpan(date , spanInput) {
 
   const todayformula = new Date(date).toLocaleDateString('en-US', {
     month: "short",
@@ -16,4 +16,5 @@ export function setDateSpan(date) {
   })
 
   spanInput.textContent = todayformula
+
 }

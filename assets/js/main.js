@@ -6,6 +6,7 @@ const links = document.querySelectorAll(".nav-link");
 const sections = document.querySelectorAll(".app-section");
 const inputDate = document.getElementById('apod-date-input')
 const spanInput = document.querySelector('.date-input-wrapper span')
+const apodDatePara = document.getElementById('apod-date')
 const loadBtn = document.getElementById('load-date-btn')
 const planetGrid = document.getElementById("planets-grid")
 
@@ -19,7 +20,7 @@ const state = {
 document.addEventListener('DOMContentLoaded', async () => {
 
   setDateInput(inputDate)
-  setDateSpan(inputDate.value)
+  setDateSpan(inputDate.value, spanInput)
 
   const [space, launches, planets] =
     await Promise.allSettled([
@@ -67,7 +68,7 @@ links.forEach((link) =>
 );
 
 inputDate.addEventListener('input', () => {
-  setDateSpan(inputDate.value)
+  setDateSpan(inputDate.value, spanInput)
 })
 
 loadBtn.addEventListener('click', async () => {

@@ -3,7 +3,8 @@ import { prepareLaunchData, preparePlanet } from "./prepareData.js";
 // Display Space
 export async function displaySpace(todayInSpace) {
 
-    document.getElementById('apod-image-container').innerHTML = ` <img
+  document.getElementById('apod-date').textContent = ` ${todayInSpace.title} - ${todayInSpace.date}`
+  document.getElementById('apod-image-container').innerHTML = ` <img
                   id="apod-image"
                   class="w-full h-full object-cover"
                   src="${todayInSpace.url}"
@@ -20,8 +21,8 @@ export async function displaySpace(todayInSpace) {
                     </button>
                   </div>
                 </div>`
-    document.getElementById('apod-content').innerHTML =
-        `<h3
+  document.getElementById('apod-content').innerHTML =
+    `<h3
                   id="apod-title"
                   class="text-lg md:text-2xl font-semibold mb-3 md:mb-4"
                 >
@@ -48,7 +49,7 @@ export async function displaySpace(todayInSpace) {
                 </div>`
 
 
-    document.getElementById('apod-media').innerHTML = `<h4 class="font-semibold mb-3 flex items-center">
+  document.getElementById('apod-media').innerHTML = `<h4 class="font-semibold mb-3 flex items-center">
                   <i class="fas fa-info-circle text-blue-400 mr-2"></i>
                   Image Details
                 </h4>
@@ -314,12 +315,12 @@ export function displayPlanets(planets) {
   }
 
   document.getElementById("planets-grid").innerHTML = cartona;
-  
+
 }
 
 // Display Details Planet
 export function displayDetailsForPlanet(planet) {
-    
+
   const info = preparePlanet(planet);
 
   const details = `<div
